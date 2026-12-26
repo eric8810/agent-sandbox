@@ -1,0 +1,1581 @@
+{
+  "schema_version": 1,
+  "survey_date": "2026-12-26",
+  "total_repositories": 194,
+  "summary_by_track": {
+    "a1": {
+      "total": 57,
+      "surveyed": 57,
+      "excluded": 0
+    },
+    "a2": {
+      "total": 55,
+      "surveyed": 48,
+      "excluded": 7
+    },
+    "b1": {
+      "total": 37,
+      "surveyed": 22,
+      "excluded": 15
+    },
+    "b2": {
+      "total": 45,
+      "surveyed": 45,
+      "excluded": 0
+    }
+  },
+  "repositories": [
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/Aditya1404Sal__wasmdroid",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/Aditya1404Sal/wasmdroid",
+      "commit_sha": "0be2318d78993991b0d7a10def6ccb19c8b8c352",
+      "commit_date": "2026-12-25"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/Aditya1404Sal__wasmkernel",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/Aditya1404Sal/wasmkernel",
+      "commit_sha": "2f9781eb6bd635484e8c192a362b398fe7aaef22",
+      "commit_date": "2026-12-25"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/JeremySu0818__unkernel",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/JeremySu0818/unkernel",
+      "commit_sha": "74c2ebdd90b78866697fc3dabff60a8b714f3147",
+      "commit_date": "2026-12-04"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/LakoMoor__xnu-unkernel",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/LakoMoor/xnu-unkernel",
+      "commit_sha": "6b422a9973c7a2383d4d1c103158a92406d90b65",
+      "commit_date": "2026-12-02"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/NJannasch__unkernel-rs",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/NJannasch/unkernel-rs",
+      "commit_sha": "3b8275e5e3219f633fa5767e114cf324c0d2dce8",
+      "commit_date": "2026-12-26"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/NotASithLord__peerd",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/NotASithLord/peerd",
+      "commit_sha": "232f0a715d7a796b114619eac2abc80a8dff3940",
+      "commit_date": "2026-12-13"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/OskarLebuda__untainer",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/OskarLebuda/untainer",
+      "commit_sha": "eaf4a5819ece3274bf0894b15e9f0d460c0dbbd7",
+      "commit_date": "2026-12-18"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/Pogo-Bash__rvwasm",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/Pogo-Bash/rvwasm",
+      "commit_sha": "43a4e154786deca077828a8e00e90b651024aaf4",
+      "commit_date": "2026-12-24"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/PycKamil__undroid",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/PycKamil/undroid",
+      "commit_sha": "af35b0a99357e9638bd2371576fd21ac4c54ec4d",
+      "commit_date": "2026-12-02"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/SbinFZ__app-os-vm",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/SbinFZ/app-os-vm",
+      "commit_sha": "62cd94d05830b23a97816c6617568df33b28513c",
+      "commit_date": "2026-12-01"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/SiliconState__WASM_Spindle",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/SiliconState/WASM_Spindle",
+      "commit_sha": "3870a31478c2937b1f55dfe7972b9695ac59f828",
+      "commit_date": "2026-12-21"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/Yhozen__pisco",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/Yhozen/pisco",
+      "commit_sha": "4f218c5c147fffc3c5419569102407d51a145a79",
+      "commit_date": "2026-12-25"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/Yhozen__unxnu",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/Yhozen/unxnu",
+      "commit_sha": "e4f026f205ed4fac703abb39fe5e7d8e7d46d0a2",
+      "commit_date": "2026-12-02"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/acoyfellow__spore",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/acoyfellow/spore",
+      "commit_sha": "bf35a4127fd5bcc4ea641ea6cd54d8a6f28c59cb",
+      "commit_date": "2026-12-24"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/adrianliechti__roomette",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/adrianliechti/roomette",
+      "commit_sha": "8ab16b97e750a522f6503c5111cc6014de1aa6c4",
+      "commit_date": "2026-12-25"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/adrianliechti__timmy",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/adrianliechti/timmy",
+      "commit_sha": "e07b3f62793bbd2ab1a6d9a9dad36a7e29e6e3b0",
+      "commit_date": "2026-12-25"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/aravind-manoj__BrowserLinux",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/aravind-manoj/BrowserLinux",
+      "commit_sha": "255868f01dd4ffcf6a458df88ede8784557a5bf9",
+      "commit_date": "2026-12-05"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/arizkami__unkernel_native",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/arizkami/unkernel_native",
+      "commit_sha": "5b3ada9279ec9b9edeb667ce51669886369593af",
+      "commit_date": "2026-12-01"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/benoitc__unkernel_beam",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/benoitc/unkernel_beam",
+      "commit_sha": "657d915533bf23be779787be505a1ee5098b1740",
+      "commit_date": "2026-12-15"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/benoitpetit__bocal",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/benoitpetit/bocal",
+      "commit_sha": "e9701b66377bd15c7a0125df5565913a52271ccd",
+      "commit_date": "2026-12-25"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/burk3__9tab",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/burk3/9tab",
+      "commit_sha": "5942838152db29c53bacb202f0d9db190e877197",
+      "commit_date": "2026-12-01"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/deepclause__agentvm",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/deepclause/agentvm",
+      "commit_sha": "183135ff32d36b58281caf565fc9bdc569c5c96c",
+      "commit_date": "2026-11-05"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/denyszhak__awesome-unkernel",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/denyszhak/awesome-unkernel",
+      "commit_sha": "329808601224b7fad6986df939ac6cead56dcc13",
+      "commit_date": "2026-12-09"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/fzakaria__tabc",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/fzakaria/tabc",
+      "commit_sha": "81a1835de9f5d58e736663572b154ddc107d25ba",
+      "commit_date": "2026-12-09"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/fzakaria__tabernetes",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/fzakaria/tabernetes",
+      "commit_sha": "778a61139e0da9aea42e2c20199d6dd487391bd9",
+      "commit_date": "2026-12-09"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/goccy__go-linux",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/goccy/go-linux",
+      "commit_sha": "56c6eb7a7dd26853bb0aa9150123518b8d99d4e4",
+      "commit_date": "2026-12-26"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/goccy__linuxwasm2go",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/goccy/linuxwasm2go",
+      "commit_sha": "6f80d4309bf56ef1ef96187626edb5129c3a85b5",
+      "commit_date": "2026-12-26"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/gregbell__unlab",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/gregbell/unlab",
+      "commit_sha": "96a6097fbbe0029c69c95dd2dd2df21fe1fc7a88",
+      "commit_date": "2026-12-09"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/guitarrapc__cs-linux",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/guitarrapc/cs-linux",
+      "commit_sha": "3e693448492d1e2a8b9c411fc0d51f4d320d10d4",
+      "commit_date": "2026-12-25"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/guitarrapc__linuxwasm2cs",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/guitarrapc/linuxwasm2cs",
+      "commit_sha": "d9bace1407049182192c12dbd7486eeefe881d83",
+      "commit_date": "2026-12-24"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/gxjones__skyline",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/gxjones/skyline",
+      "commit_sha": "59ef9aa865e016c5ea10a9857ad5c19c3f93efad",
+      "commit_date": "2026-12-07"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/jauntsh__jaunt",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/jauntsh/jaunt",
+      "commit_sha": "7a0d3719f4e817c1b26a56cd7f6eeab906ec0801",
+      "commit_date": "2026-12-06"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/joelseverin__linux-wasm",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/joelseverin/linux-wasm",
+      "commit_sha": "3103d5c877a8f6251b4b451c866a46941fd1fab3",
+      "commit_date": "2026-05-14"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/lucasgelfond__xnu-metal-unkernel",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/lucasgelfond/xnu-metal-unkernel",
+      "commit_sha": "723ca40028c8b9d89792642bbab8c4df2557c586",
+      "commit_date": "2026-12-05"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/lukeed__cryosleep",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/lukeed/cryosleep",
+      "commit_sha": "5a62de3e0230b14432932226f057493a3bba5cd4",
+      "commit_date": "2026-12-01"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/mayuki__Rulidot",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/mayuki/Rulidot",
+      "commit_sha": "8d2691de2a31881662813d6110561429934e5fa9",
+      "commit_date": "2026-12-25"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/meillaya__armory",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/meillaya/armory",
+      "commit_sha": "bae7fda3bf52a7211fff8d5ffa001b6601ae5351",
+      "commit_date": "2026-12-06"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/michidk__sidebyside",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/michidk/sidebyside",
+      "commit_sha": "c290ee1c268114ce0b00092ed22640e7d3930dcf",
+      "commit_date": "2026-12-18"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/nautrahq__nautra-linux",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/nautrahq/nautra-linux",
+      "commit_sha": "19bda5b68d3f4e18269e96dc48127312bf8f0689",
+      "commit_date": "2026-12-13"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/netoneko__akuma",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/netoneko/akuma",
+      "commit_sha": "e35977500ca1bd53096bb0b058430b9c7c388fb3",
+      "commit_date": "2026-12-26"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/nyacg__computer-made-of-pages",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/nyacg/computer-made-of-pages",
+      "commit_sha": "1063b07e302773c2c830d67770ec895aacb1637e",
+      "commit_date": "2026-12-08"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/okuoku__lkl-wasm",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/okuoku/lkl-wasm",
+      "commit_sha": "3520da9491b96bb54c73b79b0a95f575f149d565",
+      "commit_date": "2024-01-28"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/okuoku__wasmlinux-project",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/okuoku/wasmlinux-project",
+      "commit_sha": "405ac2dbd6acef74cb10591be01e164f4a5d91bb",
+      "commit_date": "2024-10-20"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/pithings__unkernel",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/pithings/unkernel",
+      "commit_sha": "0e61fec2ad8630af85e83ad44af830cf443eacc7",
+      "commit_date": "2026-12-25"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/r33drichards__unkernel-shell-sdk",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/r33drichards/unkernel-shell-sdk",
+      "commit_sha": "d34ca6e92607d046215324e3c68adbf54e6e9b3d",
+      "commit_date": "2026-11-29"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/southpolesteve__computerplease",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/southpolesteve/computerplease",
+      "commit_sha": "05175e174fcac9eff5e8e2e54a477da9579b3cc6",
+      "commit_date": "2026-12-01"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/stass__freebsd-unkernel",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/stass/freebsd-unkernel",
+      "commit_sha": "6b2a2a6fb05d29d4363bdcb5d67cdf34ef8c3828",
+      "commit_date": "2026-12-04"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/taeold__undocker",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/taeold/undocker",
+      "commit_sha": "c6ae5888b1b86a2a57880fec0a0fcf7a469c9789",
+      "commit_date": "2026-11-22"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/taeold__unoci",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/taeold/unoci",
+      "commit_sha": "9646953a0dfe038147fd138531321c41e92389d1",
+      "commit_date": "2026-12-13"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/tidemarksh__kernel",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/tidemarksh/kernel",
+      "commit_sha": "0132857ea70a91038fdf98bfebde1245a75f189c",
+      "commit_date": "2026-08-04"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/tidemarksh__tidemark",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/tidemarksh/tidemark",
+      "commit_sha": "ca489c0a4b3076b1a9375cc68596589e348b5fba",
+      "commit_date": "2026-12-19"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/tombl__distro",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/tombl/distro",
+      "commit_sha": "2d78b2e2e68d6eaf2b3ebfd138e242bfec2a7edd",
+      "commit_date": "2026-12-26"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/tombl__linux",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/tombl/linux",
+      "commit_sha": "2dc59bc784d3e6fbc11ae085bd62d301e9d44a94",
+      "commit_date": "2026-12-26"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/tsirysndr__unkernel",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/tsirysndr/unkernel",
+      "commit_sha": "9fd3fafca1a39d73a8efc6d925448b0f2d60c07d",
+      "commit_date": "2026-12-22"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/tsirysndr__unkernel-assets",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/tsirysndr/unkernel-assets",
+      "commit_sha": "d2392a1d1499d5e120d8a1f372d2824543bb5889",
+      "commit_date": "2026-12-21"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/xbtoshi__unkernel-box",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/xbtoshi/unkernel-box",
+      "commit_sha": "26d59cd9cc52e3da132d90a2472bbcedfea01568",
+      "commit_date": "2026-12-04"
+    },
+    {
+      "track": "a1",
+      "relative_path": "repos/a1/zyx-tw__cabin",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/zyx-tw/cabin",
+      "commit_sha": "49a5af01273da4983562b6c918a892000ab873d9",
+      "commit_date": "2026-12-10"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/1vcian__Vetro",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/1vcian/Vetro",
+      "commit_sha": "93b8293217368b57abb70638fdd6ce161f138ab2",
+      "commit_date": "2026-12-23"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/86Box__86Box",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/86Box/86Box",
+      "commit_sha": "d567c04bf120dd5c5eade1deb4848e6823e3978c",
+      "commit_date": "2026-12-26"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/Darin755__browser-linux",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/Darin755/browser-linux",
+      "commit_sha": "6d7004525272154b0b3828f0ee393ba9c620c627",
+      "commit_date": "2026-11-02"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/LekKit__RVVM",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/LekKit/RVVM",
+      "commit_sha": "47c7c7ac46f7aa0c2c5cb28a76907c6f42a47089",
+      "commit_date": "2026-12-23"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/Len4m__browser-agent-v86-poc",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/Len4m/browser-agent-v86-poc",
+      "commit_sha": "0543b7911c3471d5a8c3528b8caf8990fad5eeff",
+      "commit_date": "2026-09-08"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/MercuryWorkshop__anuraOS",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/MercuryWorkshop/anuraOS",
+      "commit_sha": "cc18239e5bf78e580265f09180cd079f9bc92f20",
+      "commit_date": "2026-11-04"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/Stiven-Gjekaj__hartwood",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/Stiven-Gjekaj/hartwood",
+      "commit_sha": "b22e97d0d4dba880aecbd0642d6b17ccbdb6433a",
+      "commit_date": "2026-12-07"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/WerWolv__riscv-emulator",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/WerWolv/riscv-emulator",
+      "commit_sha": "5848c2fd3878c78c03bbe1e5b65eac00f127f0bb",
+      "commit_date": "2026-04-18"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/a3f__TinyEMU",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/a3f/TinyEMU",
+      "commit_sha": "ca363467e9a62173df277186f416159d4c05a190",
+      "commit_date": "2026-11-08"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/ading2210__linuxpdf",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/ading2210/linuxpdf",
+      "commit_sha": "9d6ff291a3c1f157b22ae6d196c9a3841a3de289",
+      "commit_date": "2025-02-02"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/atrosinenko__qemujs",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/atrosinenko/qemujs",
+      "commit_sha": "abeace64b1e5b52a6ab17bdd4a0e08eb911e98d2",
+      "commit_date": "2019-05-12"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/bane9__rv64gc-emu",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/bane9/rv64gc-emu",
+      "commit_sha": "8c6af78f6ca1c746727c9f84974185019edff14b",
+      "commit_date": "2026-12-21"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/bochs-emu__Bochs",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/bochs-emu/Bochs",
+      "commit_sha": "99186b93c5a53607c183631f6ad1812307555833",
+      "commit_date": "2026-12-25"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/capsulerun__vpod",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/capsulerun/vpod",
+      "commit_sha": "3ce9bd55d2128d340c012e5dbb30c13927ac10a4",
+      "commit_date": "2026-12-12"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/cartesi__machine-emulator",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/cartesi/machine-emulator",
+      "commit_sha": "0a64f7b5b56ea09e043d2f3f4abbdd960276a531",
+      "commit_date": "2026-11-30"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/chipsalliance__dromajo",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/chipsalliance/dromajo",
+      "commit_sha": "8c0c1e3afd5cdea65d1b35872e395f988b0ec449",
+      "commit_date": "2024-11-16"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/cnlohr__mini-rv32ima",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/cnlohr/mini-rv32ima",
+      "commit_sha": "84858f58cb41899705e2ff2d6ee3b2d5c0795bfe",
+      "commit_date": "2025-12-21"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/codinguncut__jsbochs",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/codinguncut/jsbochs",
+      "commit_sha": "ba87fa90ab551e6a621f50c14d07be4ceaced1d2",
+      "commit_date": "2012-10-20"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/container2wasm__container2wasm",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/container2wasm/container2wasm",
+      "commit_sha": "0d9505256de6b86ba404b0b41150692862f53727",
+      "commit_date": "2026-12-09"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/copy__v86",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/copy/v86",
+      "commit_sha": "3b34a0f18bc999e4e846fbc8786d0aa1e16adf02",
+      "commit_date": "2026-12-26"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/d0iasm__rvemu",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/d0iasm/rvemu",
+      "commit_sha": "f55eb5b376f22a73c0cf2630848c03f8d5c93922",
+      "commit_date": "2023-10-01"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/dearchap__tinyemu",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/dearchap/tinyemu",
+      "commit_sha": "4a5d5d0747d4d8aa099a91404d360a68d2b9ceff",
+      "commit_date": "2018-10-09"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/deepclause__agentvm",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/deepclause/agentvm",
+      "commit_sha": "183135ff32d36b58281caf565fc9bdc569c5c96c",
+      "commit_date": "2026-11-05"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/fernandotcl__TinyEMU",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/fernandotcl/TinyEMU",
+      "commit_sha": "56ba49be40a3d24b65bcb3ec2180f2bdddd7b0c3",
+      "commit_date": "2020-05-25"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/flisk-sh__linux2wasm",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/flisk-sh/linux2wasm",
+      "commit_sha": "d67517252f0c53295a99f8271135bdf46f820b94",
+      "commit_date": "2026-12-25"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/franzflasch__riscv_em",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/franzflasch/riscv_em",
+      "commit_sha": "cff67166b1e87e7663688aaad4c9e9289611d833",
+      "commit_date": "2026-12-24"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/gbl08ma__waarm64",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/gbl08ma/waarm64",
+      "commit_sha": "5bc4a58e34d3feaaf8f3221968cd743ddb112171",
+      "commit_date": "2026-12-01"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/hchunhui__tiny386",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/hchunhui/tiny386",
+      "commit_sha": "10003c36b948662e5851cff5ca448aaeea78c207",
+      "commit_date": "2026-12-20"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/ibuildthecloud__rv64.js",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/ibuildthecloud/rv64.js",
+      "commit_sha": "1c7dc55a101820af3fd0c1e3a9c50df4c77d9b37",
+      "commit_date": "2026-08-17"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/jeffpar__pcjs",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/jeffpar/pcjs",
+      "commit_sha": "1f5d0c0004f10f301099590086d2263bbb50c98e",
+      "commit_date": "2026-12-24"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/jtolio__tinyemu-go",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/jtolio/tinyemu-go",
+      "commit_sha": "f57ed7338bde59818dd8249a050e31606b2233c8",
+      "commit_date": "2026-01-27"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/kitaharata__rvwasm",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/kitaharata/rvwasm",
+      "commit_sha": "75fedf6fd856dd06ac5f29bab0cc2e01264cb184",
+      "commit_date": "2026-06-15"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/kketch__muvirt",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/kketch/muvirt",
+      "commit_sha": "9706ab5397585f84563665d9b257dec9071405b0",
+      "commit_date": "2025-09-21"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/ktock__qemu-wasm",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/ktock/qemu-wasm",
+      "commit_sha": "0ef7b4e2814b231705d8371dd7997f5b72e70baf",
+      "commit_date": "2025-09-04"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/ktock__tinyemu-c2w",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/ktock/tinyemu-c2w",
+      "commit_sha": "87cc3580bd18d81bf8259120161d5fafa7181dea",
+      "commit_date": "2024-08-26"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/nepx__halfix",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/nepx/halfix",
+      "commit_sha": "37a2d1394617397b817bbcd6fdb6260bbee26a10",
+      "commit_date": "2021-01-28"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/portlandhodl__v86_64",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/portlandhodl/v86_64",
+      "commit_sha": "b67b8f5f117d672c43d3a5e59adf8bbcb70c3bd9",
+      "commit_date": "2026-12-25"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/prime-radiant-inc__external-sandbox-v86",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/prime-radiant-inc/external-sandbox-v86",
+      "commit_sha": "4134917381e7a239ffedf89553724e6dde389141",
+      "commit_date": "2026-11-16"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/progrium__env86",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/progrium/env86",
+      "commit_sha": "4749bbe9e1ff81f3a94bfc76c64f7ab34547d6d5",
+      "commit_date": "2025-01-02"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/qemu__qemu",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/qemu/qemu",
+      "commit_sha": "90f510207ed9b3dbef2ac81bd89fcbe0e8b07093",
+      "commit_date": "2026-12-26"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/riscv-software-src__riscv-angel",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/riscv-software-src/riscv-angel",
+      "commit_sha": "a0cef061d0ee0712a02a537ca3bfbbacde14d5aa",
+      "commit_date": "2017-01-25"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/riscv-software-src__riscv-isa-sim",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/riscv-software-src/riscv-isa-sim",
+      "commit_sha": "7d673bdd2582a39e39d128167c80d0e068124f5d",
+      "commit_date": "2026-12-25"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/s-macke__jor1k",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/s-macke/jor1k",
+      "commit_sha": "3c7103badda04aa899df779a258b7f2c22f04b95",
+      "commit_date": "2022-07-27"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/speedyHKjournalist__v64",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/speedyHKjournalist/v64",
+      "commit_sha": "469a91b9c9fdedb82e3e62a8de740ac2d884ae48",
+      "commit_date": "2026-12-22"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/sylirre__arm64emu-system",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/sylirre/arm64emu-system",
+      "commit_sha": "55c8128cb02d8ba3809f6579f7c6d316537e0546",
+      "commit_date": "2026-08-24"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/sysprog21__semu",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/sysprog21/semu",
+      "commit_sha": "a9752fbe30212f8a081ee5e51e46abe85e6563bf",
+      "commit_date": "2026-11-05"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/takahirox__riscv-rust",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/takahirox/riscv-rust",
+      "commit_sha": "8ee69d7a5dc7ef6d8b2bda96bf86d2923f2cf176",
+      "commit_date": "2021-08-22"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/wkoszek__emuko",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/wkoszek/emuko",
+      "commit_sha": "2b13430995d5b74d19adf89d384bd527717c64bd",
+      "commit_date": "2026-04-07"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/_excluded/TonyLianLong__uARM.wasm",
+      "bucket": "excluded",
+      "remote_url": "https://github.com/TonyLianLong/uARM.wasm",
+      "commit_sha": "996a2251e9e3e9adf2a03dd2fe280f5b8fe49bd7",
+      "commit_date": "2018-10-28"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/_excluded/edubart__webcm",
+      "bucket": "excluded",
+      "remote_url": "https://github.com/edubart/webcm",
+      "commit_sha": "535541bb6aa00ec7d1f3e0e026427e2e66b7851b",
+      "commit_date": "2025-11-13"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/_excluded/gtxzsxxk__temu",
+      "bucket": "excluded",
+      "remote_url": "https://github.com/gtxzsxxk/temu",
+      "commit_sha": "1757eb477b03e41a42c984e178e23d30f3cd2026",
+      "commit_date": "2024-10-01"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/_excluded/kilian-ai__linuxontab",
+      "bucket": "excluded",
+      "remote_url": "https://github.com/kilian-ai/linuxontab",
+      "commit_sha": "08eb427e5b926463e2fd8f24bba06287c06fe4ba",
+      "commit_date": "2026-11-01"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/_excluded/larkmjc__rv8",
+      "bucket": "excluded",
+      "remote_url": "https://github.com/larkmjc/rv8",
+      "commit_sha": "834259098a5c182874aac97d82a164d144244e1a",
+      "commit_date": "2018-09-23"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/_excluded/nullpo-head__emcc-gaia-simu",
+      "bucket": "excluded",
+      "remote_url": "https://github.com/nullpo-head/emcc-gaia-simu",
+      "commit_sha": "bd63c80af6c56b3d6f2874163a69a96287bda1f7",
+      "commit_date": "2015-06-27"
+    },
+    {
+      "track": "a2",
+      "relative_path": "repos/a2/_excluded/tidemarksh__tidemark",
+      "bucket": "excluded",
+      "remote_url": "https://github.com/tidemarksh/tidemark",
+      "commit_sha": "ca489c0a4b3076b1a9375cc68596589e348b5fba",
+      "commit_date": "2026-12-19"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/AnEntrypoint__portabox",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/AnEntrypoint/portabox",
+      "commit_sha": "8021d2f2bf7c6a31d44d0519a90b878ab25ff694",
+      "commit_date": "2026-09-23"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/AnEntrypoint__webix",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/AnEntrypoint/webix",
+      "commit_sha": "b2b56a63a2954ab4849fb09403d9363a6298bd71",
+      "commit_date": "2026-09-03"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/KarpelesLab__nixvm",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/KarpelesLab/nixvm",
+      "commit_sha": "6bd850aacc8446751164b8d6a1a1fc60e676cf4c",
+      "commit_date": "2026-12-26"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/Yhozen__pisco",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/Yhozen/pisco",
+      "commit_sha": "4f218c5c147fffc3c5419569102407d51a145a79",
+      "commit_date": "2026-12-25"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/aletheia-works__formicarium",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/aletheia-works/formicarium",
+      "commit_sha": "61e8a0fc8aa9ca2b661dd0afe41ece2565be2e88",
+      "commit_date": "2026-12-24"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/aletheia-works__paludarium",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/aletheia-works/paludarium",
+      "commit_sha": "0fe373dba73bb9937a42882b2f0fbe67783606ef",
+      "commit_date": "2026-12-26"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/backkem__wasmshim",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/backkem/wasmshim",
+      "commit_sha": "c20e85784a58121f0b62a9b93c8b31be12d3cfc9",
+      "commit_date": "2026-12-26"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/containers__bubblewrap",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/containers/bubblewrap",
+      "commit_sha": "10041dc38b56305317862a0f69d61f8f2113f774",
+      "commit_date": "2026-11-25"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/google__gvisor",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/google/gvisor",
+      "commit_sha": "40ea6580c3f705e90fcbbb72399abedc889cb2c2",
+      "commit_date": "2026-12-25"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/govlog__blink-wfork",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/govlog/blink-wfork",
+      "commit_sha": "3c6d315511801664f4e5258461e19781607c6d4b",
+      "commit_date": "2026-10-06"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/jart__blink",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/jart/blink",
+      "commit_sha": "5d4016be77e8b9284dbf0e73e46b07d3a0484624",
+      "commit_date": "2026-12-19"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/larkmjc__rv8",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/larkmjc/rv8",
+      "commit_sha": "834259098a5c182874aac97d82a164d144244e1a",
+      "commit_date": "2018-09-23"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/libriscv__libriscv",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/libriscv/libriscv",
+      "commit_sha": "910a54919e6199e669ca967946f60fcd4aae0c8a",
+      "commit_date": "2026-12-23"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/lunixbochs__usercorn",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/lunixbochs/usercorn",
+      "commit_sha": "c26ba68d8287b600d21772a11666c0bd680abfa0",
+      "commit_date": "2019-03-19"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/microsoft__litebox",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/microsoft/litebox",
+      "commit_sha": "ddd6de05c1ad7a02134cf529398911f6c6811007",
+      "commit_date": "2026-12-22"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/proot-me__proot",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/proot-me/proot",
+      "commit_sha": "25dc6a3134891f98a79f57ce1c2c1b23ff15cad1",
+      "commit_date": "2026-10-02"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/qilingframework__qiling",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/qilingframework/qiling",
+      "commit_sha": "86c927cb329993b14e2586e04d1dd7a90deee5fb",
+      "commit_date": "2026-09-05"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/robalb__blink",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/robalb/blink",
+      "commit_sha": "9b26c8583c86e10c817b587fdd0fce8e59b9ac25",
+      "commit_date": "2026-11-15"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/robalb__x86-64-playground",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/robalb/x86-64-playground",
+      "commit_sha": "9aabe1b9e39cd7369c752d984ef4e9bed1896df3",
+      "commit_date": "2026-11-06"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/sysprog21__rv32emu",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/sysprog21/rv32emu",
+      "commit_sha": "02e504242da80fd6f9776167fd9b87e8a865d84e",
+      "commit_date": "2026-12-21"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/userland-run__nano",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/userland-run/nano",
+      "commit_sha": "a521242c62e4ef4ab332d21ed412d6c68aaa8715",
+      "commit_date": "2026-12-12"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/yomaytk__elfconv",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/yomaytk/elfconv",
+      "commit_sha": "8bfe808601181678ab3ec7b17d52646e2d47fe02",
+      "commit_date": "2026-07-06"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/_excluded/FEX-Emu__FEX",
+      "bucket": "excluded",
+      "remote_url": "https://github.com/FEX-Emu/FEX",
+      "commit_sha": "1a5f14aa06f4afc078faaf7ac24455f6da3680b3",
+      "commit_date": "2026-12-23"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/_excluded/Wasm-Thin-Kernel-Interfaces__WALI",
+      "bucket": "excluded",
+      "remote_url": "https://github.com/Wasm-Thin-Kernel-Interfaces/WALI",
+      "commit_sha": "e747dfcc42515693d68726da3ef7d38527df3f74",
+      "commit_date": "2026-12-24"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/_excluded/anthropics__sandbox-runtime",
+      "bucket": "excluded",
+      "remote_url": "https://github.com/anthropics/sandbox-runtime",
+      "commit_sha": "47408b1994099a3c42dbb849e95d225dbfabaf2b",
+      "commit_date": "2026-12-22"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/_excluded/boxlite-ai__boxlite",
+      "bucket": "excluded",
+      "remote_url": "https://github.com/boxlite-ai/boxlite",
+      "commit_sha": "508679f569ca36d8213b2d8fa9e6387297d333fe",
+      "commit_date": "2026-12-26"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/_excluded/butter-dot-dev__bVisor",
+      "bucket": "excluded",
+      "remote_url": "https://github.com/butter-dot-dev/bVisor",
+      "commit_sha": "bca8b1ee71744591169e09499bdcef3192f41353",
+      "commit_date": "2026-02-23"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/_excluded/capsulerun__vpod",
+      "bucket": "excluded",
+      "remote_url": "https://github.com/capsulerun/vpod",
+      "commit_sha": "3ce9bd55d2128d340c012e5dbb30c13927ac10a4",
+      "commit_date": "2026-12-12"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/_excluded/linux-noah__noah",
+      "bucket": "excluded",
+      "remote_url": "https://github.com/linux-noah/noah",
+      "commit_sha": "cab1ee38fa65640c6f7a0b14a0b5d3535b947389",
+      "commit_date": "2020-06-09"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/_excluded/multikernel__sandlock",
+      "bucket": "excluded",
+      "remote_url": "https://github.com/multikernel/sandlock",
+      "commit_sha": "34f3a7356139a1b54335aca3f695e5cc76ab5918",
+      "commit_date": "2026-12-23"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/_excluded/nolabs-ai__nono",
+      "bucket": "excluded",
+      "remote_url": "https://github.com/nolabs-ai/nono",
+      "commit_sha": "d51bd46bab3f1970b79caa21f3563ba2ec71da08",
+      "commit_date": "2026-12-21"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/_excluded/opensandbox-group__OpenSandbox",
+      "bucket": "excluded",
+      "remote_url": "https://github.com/opensandbox-group/OpenSandbox",
+      "commit_sha": "583808247534addc7f7fb6ea265bb3c76bc854f7",
+      "commit_date": "2026-12-26"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/_excluded/ptitSeb__box64",
+      "bucket": "excluded",
+      "remote_url": "https://github.com/ptitSeb/box64",
+      "commit_sha": "1ae1ea7e1b17f6a82cfafd98f76ec03537239476",
+      "commit_date": "2026-12-25"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/_excluded/superradcompany__microsandbox",
+      "bucket": "excluded",
+      "remote_url": "https://github.com/superradcompany/microsandbox",
+      "commit_sha": "181904cde7ac3a9565adb33e9b909470b4c773b2",
+      "commit_date": "2026-12-24"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/_excluded/sysprog21__elfuse",
+      "bucket": "excluded",
+      "remote_url": "https://github.com/sysprog21/elfuse",
+      "commit_sha": "b57a576a3ece514df1a7464e5c708ed6227f70b8",
+      "commit_date": "2026-12-26"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/_excluded/sysprog21__kbox",
+      "bucket": "excluded",
+      "remote_url": "https://github.com/sysprog21/kbox",
+      "commit_sha": "86df60a932c826fc147db0a79c2bc5ecd6397f04",
+      "commit_date": "2026-04-29"
+    },
+    {
+      "track": "b1",
+      "relative_path": "repos/b1/_excluded/xnacly__stinkarm",
+      "bucket": "excluded",
+      "remote_url": "https://github.com/xnacly/stinkarm",
+      "commit_sha": "66243ff722ceae1c3ed6c2545321c4f95ad0595e",
+      "commit_date": "2026-08-16"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/Automattic__kandelo",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/Automattic/kandelo",
+      "commit_sha": "f8612113e7bd52a5ce31011d556d7ce1519424be",
+      "commit_date": "2026-11-10"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/Dyspel__webcontainer",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/Dyspel/webcontainer",
+      "commit_sha": "8274369e240664de2b764a88c064291d989bbd99",
+      "commit_date": "2026-12-24"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/GoogleChromeLabs__wasi-fs-access",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/GoogleChromeLabs/wasi-fs-access",
+      "commit_sha": "f5300cdcb2481b8171b24849d3b6e567a1168afe",
+      "commit_date": "2021-10-24"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/Lind-Project__lind-wasm",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/Lind-Project/lind-wasm",
+      "commit_sha": "eaae4bc075077851e29f8bd30d7ff3888c859ab8",
+      "commit_date": "2026-12-09"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/Parassharmaa__agent-sandbox",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/Parassharmaa/agent-sandbox",
+      "commit_sha": "50115d9e26d7479702a996fe38703a62f88bb32e",
+      "commit_date": "2026-12-07"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/Sandpack__nodebox-runtime",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/Sandpack/nodebox-runtime",
+      "commit_sha": "65a4ccf5507e1d93616445c93af88e18a9c499cf",
+      "commit_date": "2023-11-29"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/ScelarOrg__NodePod",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/ScelarOrg/NodePod",
+      "commit_sha": "7417a3b7d7666f1354ad00c7f540b2a089338b85",
+      "commit_date": "2026-12-17"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/Wasm-Thin-Kernel-Interfaces__WALI",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/Wasm-Thin-Kernel-Interfaces/WALI",
+      "commit_sha": "e747dfcc42515693d68726da3ef7d38527df3f74",
+      "commit_date": "2026-12-24"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/alganet__wasi-sh",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/alganet/wasi-sh",
+      "commit_sha": "a1c6c3e73850db6a56a57023441b103125b9ec7c",
+      "commit_date": "2026-09-04"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/amlalabs__amla-sandbox",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/amlalabs/amla-sandbox",
+      "commit_sha": "169384f65d6d0c3d8e58611462d6b4130dac53bb",
+      "commit_date": "2026-05-15"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/amlalabs__amla-sandbox-core",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/amlalabs/amla-sandbox-core",
+      "commit_sha": "c224830da01d2223b49a485b13db378df86d186c",
+      "commit_date": "2026-05-15"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/antmicro__jswasi",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/antmicro/jswasi",
+      "commit_sha": "646643fe3fb7901f48ed51a72f46821fdc7246ff",
+      "commit_date": "2026-12-22"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/bjorn3__browser_wasi_shim",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/bjorn3/browser_wasi_shim",
+      "commit_sha": "b068ec2c22d68581c48f2592f8cca1681bf71a98",
+      "commit_date": "2026-02-03"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/bytecodealliance__wasi-virt",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/bytecodealliance/wasi-virt",
+      "commit_sha": "ee89fc81d89cf30665c495a3a887ca6ed65b763b",
+      "commit_date": "2026-12-18"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/capsulerun__runtime",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/capsulerun/runtime",
+      "commit_sha": "7588fc7d24dddc5f8da38e51beb6c0d4eb30d061",
+      "commit_date": "2026-10-12"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/coplane__localsandbox",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/coplane/localsandbox",
+      "commit_sha": "a9544e3b6756eb3f5e1f0e25dc1d38ff60db9987",
+      "commit_date": "2026-04-15"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/deepclause__agentvm",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/deepclause/agentvm",
+      "commit_sha": "183135ff32d36b58281caf565fc9bdc569c5c96c",
+      "commit_date": "2026-11-05"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/dzfrias__wsh",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/dzfrias/wsh",
+      "commit_sha": "8bfeab3a3f20e3a73d35a14b4f39c19e571fdacb",
+      "commit_date": "2024-03-31"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/eryx-org__eryx",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/eryx-org/eryx",
+      "commit_sha": "2853aba06456bac9160a366fb84b02ccb4c8fcef",
+      "commit_date": "2026-12-23"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/everruns__bashkit",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/everruns/bashkit",
+      "commit_sha": "1ffe628824b58291352d581a074d92bcbd44a3df",
+      "commit_date": "2026-12-25"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/ewhauser__gbash",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/ewhauser/gbash",
+      "commit_sha": "64eb59678c116708f96c9172da15a0ed52dd8daf",
+      "commit_date": "2026-10-23"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/jupyterlite__cockle",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/jupyterlite/cockle",
+      "commit_sha": "df875377a403e62de38e56fdf36275864248b64c",
+      "commit_date": "2026-12-17"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/kateinoigakukun__wasi-vfs",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/kateinoigakukun/wasi-vfs",
+      "commit_sha": "0f4db4b64882db50ef8c04018e7e98bf59a63f92",
+      "commit_date": "2026-04-12"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/leaningtech__browserpod-meta",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/leaningtech/browserpod-meta",
+      "commit_sha": "cff18e82807051266f3c853deb61001c12615734",
+      "commit_date": "2026-12-22"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/leaningtech__cheerpx-meta",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/leaningtech/cheerpx-meta",
+      "commit_sha": "8891d62e118b6858099deaee2803dd3471204413",
+      "commit_date": "2026-12-11"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/leaningtech__webvm",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/leaningtech/webvm",
+      "commit_sha": "05a35c006802b5d1981eb703f8df049e0489e1ac",
+      "commit_date": "2026-12-22"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/lifo-sh__lifo",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/lifo-sh/lifo",
+      "commit_sha": "9b72f06870295cc11aeb2ce42e33d6df69187df4",
+      "commit_date": "2026-12-18"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/macaly__almostnode",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/macaly/almostnode",
+      "commit_sha": "6ab61f3129093ea240a199c34bd69368628aaff9",
+      "commit_date": "2026-02-14"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/maitrungduc1410__vivari",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/maitrungduc1410/vivari",
+      "commit_sha": "5c3fd771b101eca9796dd4f4fc39a8166393ea41",
+      "commit_date": "2026-12-20"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/mayflower__wasmsh",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/mayflower/wasmsh",
+      "commit_sha": "beb3eff548be7beb6dfdda3bf7c2f893f51d9c26",
+      "commit_date": "2026-09-22"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/microsoft__vscode-wasm",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/microsoft/vscode-wasm",
+      "commit_sha": "f9e8656cfa54b1b6a40b703ca04f49ef138d4e92",
+      "commit_date": "2026-12-16"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/mrtc0__sbsh",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/mrtc0/sbsh",
+      "commit_sha": "3b8eb2d4e247dc797776ebc9c8ac62808c63c5e7",
+      "commit_date": "2026-12-23"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/reubeno__brush",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/reubeno/brush",
+      "commit_sha": "bc8353d56e278b0705c35eedc462538e1af8c349",
+      "commit_date": "2026-12-25"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/sagemathinc__cowasm",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/sagemathinc/cowasm",
+      "commit_sha": "cd512732d002f6e5447143c963dbc59950908266",
+      "commit_date": "2026-08-09"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/shantanugoel__rust-bash",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/shantanugoel/rust-bash",
+      "commit_sha": "68d6dbaf7ae059e29cfe1570a421b0e710ec8572",
+      "commit_date": "2026-04-05"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/stackblitz__webcontainer-core",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/stackblitz/webcontainer-core",
+      "commit_sha": "539de1335e893ebe8eaf2df69cd5f056babf1091",
+      "commit_date": "2025-04-22"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/tersePrompts__bashkit4j",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/tersePrompts/bashkit4j",
+      "commit_sha": "15dc3714d392ac25c36b10c0d0f1d8321af6b3b8",
+      "commit_date": "2026-09-06"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/thecodacus__OpenWebContainer",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/thecodacus/OpenWebContainer",
+      "commit_sha": "9550cef61c0a793cf7bbfb829a978972c03775d2",
+      "commit_date": "2025-08-20"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/tractordev__wanix",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/tractordev/wanix",
+      "commit_sha": "dd17950e1d67d51c0b65d81d2597e0507ac67b89",
+      "commit_date": "2026-10-26"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/tursodatabase__agentfs",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/tursodatabase/agentfs",
+      "commit_sha": "0a014ebd4918615baff589ed17486e557e7c6a23",
+      "commit_date": "2026-06-03"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/vercel-labs__just-bash",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/vercel-labs/just-bash",
+      "commit_sha": "b6e39d4a5d90ab5245b4788ca28607cd454ebede",
+      "commit_date": "2026-12-24"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/waffle-computer__kernel",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/waffle-computer/kernel",
+      "commit_sha": "b99dcb583ab44de5f76fde6280e2d237cc5e57e8",
+      "commit_date": "2026-12-26"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/waffle-computer__os",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/waffle-computer/os",
+      "commit_sha": "0a4ef3fd943a4c0dc90bc63cb76607a00c10500e",
+      "commit_date": "2026-12-24"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/wasmerio__wasmer",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/wasmerio/wasmer",
+      "commit_sha": "5684dea91d0d2d70d13ba667b77dcb2ff5ea123c",
+      "commit_date": "2026-12-04"
+    },
+    {
+      "track": "b2",
+      "relative_path": "repos/b2/wasmerio__wasmer-sdk",
+      "bucket": "surveyed",
+      "remote_url": "https://github.com/wasmerio/wasmer-sdk",
+      "commit_sha": "ddbd6cda7ae1ddc7f744ae42225137c859e9b981",
+      "commit_date": "2026-11-07"
+    }
+  ]
+}
